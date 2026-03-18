@@ -73,7 +73,7 @@ Risk scoring: `Safe` → `Low Risk` → `Medium Risk` → `High Risk`
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/crimescope.git
+git clone https://github.com/Alanbiju255/crimescope.git
 cd crimescope
 
 # 2. Install dependencies
